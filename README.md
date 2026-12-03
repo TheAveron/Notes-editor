@@ -183,3 +183,17 @@ npm test
 
 Ils vérifient la conversion des dossiers de `documents/` (aller-retour exact), les blocs
 partagés, les références manquantes et l'API du serveur (y compris ses protections).
+
+## Licences
+
+Le dépôt contient deux sortes d'œuvres, sous deux licences :
+
+| Quoi | Licence | Fichier |
+| --- | --- | --- |
+| **Contenu** : le lore (`archive/`, `documents/` et ses PDF, textes affichés par le site) | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.fr) — © TheAveron | [`LICENSE-CONTENU.md`](LICENSE-CONTENU.md) |
+| **Code** : l'éditeur (HTML, CSS, JavaScript, serveur, outils, tests) | GNU GPL v3 | [`LICENSE`](LICENSE) |
+
+En pratique, chacun peut lire, partager et adapter le lore (par exemple pour ses parties),
+**sans usage commercial**, en **citant l'auteur** et en diffusant ses adaptations **sous la
+même licence**. Le site publié rappelle ces conditions en bas de chaque page.
+
