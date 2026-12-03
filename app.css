@@ -1570,6 +1570,22 @@ button:focus-visible,
     color: #fff;
 }
 
+/* Mention de licence sous l'aperçu et les pages de l'archive */
+.license-footer {
+    max-width: 210mm;
+    margin: 8px auto 0;
+    padding: 0 16px 24px;
+    font-family: var(--sans);
+    font-size: 11px;
+    line-height: 1.6;
+    color: var(--ui-muted);
+    text-align: center;
+}
+.license-footer a {
+    color: var(--ui-accent);
+    text-decoration: underline;
+}
+
 /* ---------- PRINT ---------- */
 /* Chaque .page mesure exactement une feuille A4 (marges internes incluses via son padding) :
    la marge d'impression doit donc être nulle, sinon chaque page déborde sur la suivante

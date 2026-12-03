@@ -8,7 +8,7 @@ function archiveRoot() {
     return document.getElementById("archive-view");
 }
 function h(html) {
-    archiveRoot().innerHTML = html;
+    archiveRoot().innerHTML = html + LICENSE_FOOTER_HTML;
     archiveRoot().scrollTop = 0;
 }
 const pad2 = (n) => String(n).padStart(2, "0");
