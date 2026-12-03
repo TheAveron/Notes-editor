@@ -21,7 +21,7 @@
       "rows": [
         {
           "a": "Niveau",
-          "b": "Local, point d'entrée de campagne"
+          "b": "Local, première porte d'entrée vers la collection"
         },
         {
           "a": "Complication",
@@ -84,7 +84,7 @@
       "rows": [
         {
           "a": "Niveau",
-          "b": "Mondial, fil rouge de campagne"
+          "b": "Mondial, fil conducteur de toute la collection"
         },
         {
           "a": "Complication",

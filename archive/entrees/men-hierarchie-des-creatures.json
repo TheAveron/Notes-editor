@@ -139,7 +139,7 @@
     {
       "id": "id_dfdce271",
       "type": "paragraph",
-      "text": "Note — Un Dévoreur de seuil ayant réussi sa possession est un formidable levier d'enquête : le PNJ « possédé » peut sembler socialement normal, la créature imitant son hôte pour ne pas se faire repérer.",
+      "text": "Note — Un Dévoreur de seuil ayant réussi sa possession est un formidable levier d'enquête : l'hôte « possédé » peut sembler socialement normal, la créature imitant son hôte pour ne pas se faire repérer.",
       "italic": false
     },
     {
@@ -171,7 +171,7 @@
     {
       "id": "id_e46cddf8",
       "type": "paragraph",
-      "text": "Note — Un antagoniste récurrent crédible pour une campagne régionale, sans nécessiter l'intervention directe du Gardien à chaque incident.",
+      "text": "Note — Une menace capable de ronger une région entière sur la durée, sans que le Gardien intervienne directement à chaque incident.",
       "italic": false
     },
     {
@@ -203,7 +203,7 @@
     {
       "id": "id_48becbdd",
       "type": "paragraph",
-      "text": "Note — Un enjeu de fin de campagne plutôt qu'une menace récurrente.",
+      "text": "Note — Un péril d'une tout autre ampleur qu'une menace récurrente.",
       "italic": false
     }
   ]
