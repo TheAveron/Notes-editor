@@ -149,7 +149,7 @@ function updateTocPages() {
 
 /* ---------- Mention de licence (affichée sur le site, jamais imprimée) ---------- */
 const LICENSE_FOOTER_HTML = `<footer class="license-footer no-print">
-    Lore © TheAveron, sous licence
+    Lore © Averon, sous licence
     <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.fr" rel="license" target="_blank">CC BY-NC-SA 4.0</a>
     : vous pouvez le partager et l'adapter, sans usage commercial, en citant l'auteur et sous la même licence.
     Code sous <a href="https://github.com/TheAveron/Notes-editor/blob/main/LICENSE" target="_blank">GPL v3</a>.

@@ -1,6 +1,6 @@
 # Licence du contenu (lore)
 
-© TheAveron
+© Averon
 
 Le **contenu** de ce dépôt — l'univers, ses textes et ses documents — est mis à disposition
 selon les termes de la licence
@@ -28,7 +28,7 @@ concerné : il est distribué sous licence GNU GPL v3, voir [`LICENSE`](LICENSE)
 - **Attribution** : citez l'auteur, indiquez la licence avec un lien vers elle, et signalez
   si vous avez fait des modifications. Par exemple :
 
-  > D'après l'Atelier de Dossiers de TheAveron
+  > D'après l'Atelier de Dossiers d'Averon
   > (<https://github.com/TheAveron/Notes-editor>), sous licence CC BY-NC-SA 4.0.
   > Modifié par … .
 

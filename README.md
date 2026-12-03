@@ -190,7 +190,7 @@ Le dépôt contient deux sortes d'œuvres, sous deux licences :
 
 | Quoi | Licence | Fichier |
 | --- | --- | --- |
-| **Contenu** : le lore (`archive/`, `documents/` et ses PDF, textes affichés par le site) | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.fr) — © TheAveron | [`LICENSE-CONTENU.md`](LICENSE-CONTENU.md) |
+| **Contenu** : le lore (`archive/`, `documents/` et ses PDF, textes affichés par le site) | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.fr) — © Averon | [`LICENSE-CONTENU.md`](LICENSE-CONTENU.md) |
 | **Code** : l'éditeur (HTML, CSS, JavaScript, serveur, outils, tests) | GNU GPL v3 | [`LICENSE`](LICENSE) |
 
 En pratique, chacun peut lire, partager et adapter le lore (par exemple pour ses parties),
